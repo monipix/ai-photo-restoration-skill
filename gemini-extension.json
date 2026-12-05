@@ -1,0 +1,12 @@
+{
+  "name": "monipix-photo-restoration",
+  "version": "1.0.0",
+  "description": "Restore old, scratched, faded, or monochrome photos with archival damage repair, face detail recovery, optional colorization, and 2x/4x output.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://photo-restoration.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

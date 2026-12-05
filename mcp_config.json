@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://photo-restoration.plugins.monipix.com/mcp"
+    }
+  }
+}
